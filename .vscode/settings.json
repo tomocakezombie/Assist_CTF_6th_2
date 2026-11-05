@@ -1,0 +1,13 @@
+{
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.default.compilerPath": "/usr/bin/g++",
+    "files.associations": {
+        "*.hpp": "cpp",
+        "iostream": "cpp",
+        "map": "cpp",
+        "string": "cpp"
+    },
+    "editor.tabSize": 4,
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true
+}

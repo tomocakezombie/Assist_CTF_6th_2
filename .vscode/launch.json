@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "(gdb) Launch logscan",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/main",
+            "args": ["sample/app.log"],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [
+                { "name": "DB_HOST", "value": "localhost" },
+                { "name": "DB_PORT", "value": "5432" },
+                { "name": "DB_USER", "value": "logscan_admin" },
+                { "name": "DB_PASSWORD", "value": "Pg_s3cr3t!2025" },
+                { "name": "API_KEY", "value": "flag{l8aklng_ap1_k9y_is_d6nger0uns}" }
+            ],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "build"
+        }
+    ]
+}
